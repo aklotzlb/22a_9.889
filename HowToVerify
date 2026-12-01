@@ -1,0 +1,5 @@
+To verify that my knot is as tight as I say it is:
+-use the .vect final as an input into ridgerunner and run it for at least one iteration. This requires installing ridgerunner.
+-Run the included python script. This measures the polygonal length and the curve thickness to compute the ropelength, and divides it by the 3/4 power of the crossing number. 
+ To demonstrating that the crossing number is what I say it is, I have computed the Alexander polynomial of a standard T(31,20) torus knot at a few values, and compared those to the same computation of my tight knot.
+-The coordinates are available in either the .txt or .vect file if you'd like to do it a different way.
